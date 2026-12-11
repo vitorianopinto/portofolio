@@ -1,5 +1,5 @@
 :root{--bg:#07111f;--panel:#0d1b2e;--panel2:#10233b;--text:#eef6ff;--muted:#9fb0c5;--line:#1c334d;--accent:#43e6a4;--accent2:#69a7ff;--shadow:0 20px 60px rgba(0,0,0,.25)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}a{color:inherit;text-decoration:none}.container{width:95%;margin:auto}
 .nav-wrap{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;gap:28px}.logo{font-size:25px;font-weight:800;margin-right:auto}.logo span{color:var(--accent)}.nav-links{display:flex;gap:24px}.nav-links a{color:var(--muted);font-size:14px}.nav-links a:hover{color:var(--accent)}.theme-btn,.menu-toggle{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px;width:40px;height:40px;cursor:pointer}.menu-toggle{display:none}
 .hero{padding:105px 0 90px;background:radial-gradient(circle at 80% 25%,rgba(67,230,164,.09),transparent 30%),radial-gradient(circle at 15% 20%,rgba(105,167,255,.1),transparent 28%)}.hero-grid{display:grid;grid-template-columns:1.3fr .8fr;gap:70px;align-items:center}.eyebrow,.section-tag{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-3px;margin:18px 0}.hero h1 span{color:var(--accent)}.hero-text{font-size:18px;color:var(--muted);max-width:680px}.hero-actions{display:flex;gap:12px;margin:30px 0}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid var(--line);cursor:pointer}.primary{background:var(--accent);color:#04120d;border-color:var(--accent)}.secondary{background:transparent}.quick-stats{display:flex;gap:30px;margin-top:42px}.quick-stats div{display:flex;flex-direction:column}.quick-stats strong{font-size:16px}.quick-stats span{font-size:12px;color:var(--muted)}
 .terminal-card{background:#050c16;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}.terminal-top{height:42px;border-bottom:1px solid #172538;display:flex;align-items:center;gap:7px;padding:0 15px;color:#6f8094;font-size:12px}.terminal-top i{width:8px;height:8px;border-radius:50%;background:#34485e}.terminal-top span{margin-left:8px}.terminal-body{padding:24px;font-family:ui-monospace,SFMono-Regular,monospace;font-size:13px}.terminal-body p{margin:0 0 15px}.green{color:var(--accent)}.muted{color:#7890aa}.online{color:var(--accent)}
@@ -13,3 +13,15 @@ footer{border-top:1px solid var(--line);padding:25px 0}.footer{display:flex;just
 @media(max-width:900px){.hero-grid,.two-col,.education,.contact-grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.hero{padding-top:75px}.two-col{gap:35px}.education,.contact-grid{gap:40px}.nav-links{display:none}.menu-toggle{display:block}.nav.open .nav-links{display:flex;position:absolute;top:72px;left:0;right:0;padding:18px 4%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;gap:12px}.nav.open .nav-links a{font-size:16px}.theme-btn{display:none}}
 @media(max-width:600px){.hero h1{letter-spacing:-2px}.skill-grid,.project-grid{grid-template-columns:1fr}.section{padding:75px 0}.hero-actions{flex-direction:column}.quick-stats{gap:20px}.terminal-card{margin-top:10px}.footer{flex-direction:column;gap:12px}}
 .light{--bg:#f5f8fc;--panel:#fff;--panel2:#eef4fa;--text:#102033;--muted:#5e7187;--line:#d7e1eb;--accent:#087f58;--accent2:#2267bd}.light .nav-wrap{background:rgba(245,248,252,.86)}.light .terminal-card{background:#102033;color:#eef6ff}.light .terminal-top{border-color:#263b52}.light .terminal-body{color:#eef6ff}.light .alt{background:#edf3f8}.light .contact-section{background:#eef4fa}
+
+/* Profile Photo */
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    border: 3px solid #34d399;
+    display: block;
+    margin-bottom: 25px;
+}
